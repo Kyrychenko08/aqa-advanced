@@ -1,0 +1,30 @@
+{
+  "name": "project_for_hm-3.1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "project_for_hm-3.1",
+  "main": "nodeBasics/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kyrychenko08/aqa-advanced.git"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "qa",
+    "automation",
+    "homework"
+  ],
+  "author": "Oleksii Kyrychenko",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kyrychenko08/aqa-advanced/issues"
+  },
+  "homepage": "https://github.com/Kyrychenko08/aqa-advanced#readme",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
